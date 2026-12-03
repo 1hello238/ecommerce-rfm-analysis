@@ -1,0 +1,10 @@
+# 忽略大的数据集
+UserBehavior.csv
+order_detail.csv
+
+# 其他 csv 文件
+*.csv
+
+# Windows 系统垃圾文件
+Thumbs.db
+desktop.ini
